@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <header>
+            <h1>Products</h1>
+            <button id="logoutBtn">Logout</button>
+        </header>
+        <div id="loading">Loading products...</div>
+        <div id="products"></div>
+        <div class="cart">
+            <h2>Your Cart (<span id="cartCount">0</span>)</h2>
+            <ul id="cartItems"></ul>
+        </div>
+    </div>
+    <script src="js/storage.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/products.js"></script>
+</body>
+</html>
